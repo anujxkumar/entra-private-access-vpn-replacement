@@ -3,6 +3,17 @@
 > **Use this when:** remote users only need the SSL VPN to reach on-prem file shares (and some line-of-business servers), and you want to retire the VPN in favour of Microsoft Entra Private Access with the Global Secure Access client.
 > **Platforms:** Microsoft Entra ID (P1 + Private Access licence), Global Secure Access, Private Network Connector on Windows Server, Intune, Windows 10/11 (Entra joined or hybrid joined), Active Directory · **Effort:** 2–4 days + pilot · **Risk:** Medium (name resolution and Group Policy over the tunnel)
 
+**At a glance**
+
+```mermaid
+flowchart LR
+  U["Remote user<br/>Global Secure Access client"] --> E["Entra ID<br/>Conditional Access"]
+  E --> GSA["Microsoft SSE edge"]
+  GSA --> C["Private network<br/>connector on-prem"]
+  C --> FS["File shares and<br/>LOB apps"]
+  VPN["Old SSL VPN"] -. "retired" .-> FS
+```
+
 ## Contents
 - [Repository contents](#repository-contents)
 - [1. Overview & scope](#1-overview--scope)
