@@ -3,6 +3,13 @@
 > **Use this when:** remote users only need the SSL VPN to reach on-prem file shares (and some line-of-business servers), and you want to retire the VPN in favour of Microsoft Entra Private Access with the Global Secure Access client.
 > **Platforms:** Microsoft Entra ID (P1 + Private Access licence), Global Secure Access, Private Network Connector on Windows Server, Intune, Windows 10/11 (Entra joined or hybrid joined), Active Directory · **Effort:** 2–4 days + pilot · **Risk:** Medium (name resolution and Group Policy over the tunnel)
 
+> [!NOTE]
+> **In plain words:** Many staff only use the VPN to open shared drives. Entra Private Access replaces that: a small app on the laptop quietly connects them to just those shares after checking who they are. There's no "connect to VPN" button, and nothing on the office network is exposed to the internet.
+>
+> **Who it helps:** Organisations that want to retire an old SSL VPN.  
+> **What you end up with:** Remote staff open the same file paths as they do in the office, and the VPN is switched off.  
+> **Real-world size:** 2–4 days plus a pilot.
+
 **At a glance**
 
 ```mermaid
