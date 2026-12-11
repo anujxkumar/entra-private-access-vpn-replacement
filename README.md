@@ -179,6 +179,16 @@ Run on a remote pilot PC (home network, no VPN):
 - [ ] SSL VPN disabled, config export archived, firewall rules removed
 - [ ] User guide sent: "no VPN needed, use the same drive letters"
 
+## Symptoms and error messages this guide helps with
+
+If you searched for one of these, you're in the right place:
+
+- **Replace an SSL VPN with Microsoft Entra Private Access**: Global Secure Access design.
+- **Global Secure Access client connected but file shares or mapped drives don't work**: Private DNS, connector reachability and Kerberos to domain controllers.
+- **Which domain controller ports does Private Access need?**: Ports for Kerberos, LDAP, DNS and SMB.
+- **Quick Access vs per-app access in Entra Private Access**: When to use each.
+- **Map network drives with Intune for Private Access users**: Drive mapping section.
+
 ## References
 **Microsoft Learn: Global Secure Access**
 - [Tutorial: VPN replacement with Quick Access](https://learn.microsoft.com/entra/global-secure-access/tutorial-private-access-vpn-replacement) · [Configure Quick Access](https://learn.microsoft.com/entra/global-secure-access/how-to-configure-quick-access)
